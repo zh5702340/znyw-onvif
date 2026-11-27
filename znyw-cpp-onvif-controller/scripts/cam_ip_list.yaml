@@ -1,0 +1,41 @@
+# JAVA WEB 服务的地址
+WEB_SERVER_URI:
+  http://192.168.0.115:8080/center/camera/ptz/
+
+# onvif 动作列表
+# 随机选择后，和 WEB_SERVER_URI 拼接成请求地址
+ACTION:
+  - register
+  - left
+  - right
+  - up
+  - down
+  - focus add
+  - focus minus
+  - iris add
+  - iris minus
+  - zoom add
+  - zoom minus
+  - speed add
+  - speed minus
+
+# onvif 动作停止
+STOP:
+  - stop
+
+# 每个动作的最大持续时间，单位毫秒
+# 将从 500 毫秒到设置之间，随机生成动作持续时间
+ACT_BUTTON_PRESS_TIME:
+  - 1500
+
+# 2个动作的间隔时间，单位毫秒
+# 将从 300 毫秒到设置之间，随机两个动作的间隔时间
+# 可按需修改，来模拟不同强度的点击操作
+TIME_BETWEEN_ACTION:
+  - 500
+
+# 任务列表，分别为 ip, channel_id, uname, passwd, channel_no
+# 可按需求增加，有多少条数据，就会生成多少个线程来随机生成动作
+LIST:
+  - ["192.168.0.108", "2016328827819393026", "admin", "Znyw@.124", "1"]
+  - ["192.168.0.110", "2016328827819393027", "admin", "Znyw@.124", "1"]

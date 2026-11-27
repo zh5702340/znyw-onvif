@@ -1,0 +1,25 @@
+2 个线程，随机跑2个球机，随机跑不同的操作，操作时间随机在500 ~ 1500 毫秒之间；2个操作之间间隔随机在500 ~ 1500 毫秒之间
+1 个线程，随机在 3 到 5 秒内，随机取 2 个球机的状态
+跑 60 分钟
+不存在：
+corrupted double-linked list
+double free or corruption (out)
+malloc(): unsorted double linked list corrupted
+Aborted
+的问题
+
+
+==1669== HEAP SUMMARY:
+==1669==     in use at exit: 2,404 bytes in 14 blocks
+==1669==   total heap usage: 456,454 allocs, 456,440 frees, 47,569,776 bytes allocated
+==1669== 
+==1669== LEAK SUMMARY:
+==1669==    definitely lost: 0 bytes in 0 blocks
+==1669==    indirectly lost: 0 bytes in 0 blocks
+==1669==      possibly lost: 576 bytes in 2 blocks
+==1669==    still reachable: 1,828 bytes in 12 blocks
+==1669==         suppressed: 0 bytes in 0 blocks
+==1669== Rerun with --leak-check=full to see details of leaked memory
+==1669== 
+==1669== For lists of detected and suppressed errors, rerun with: -s
+==1669== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

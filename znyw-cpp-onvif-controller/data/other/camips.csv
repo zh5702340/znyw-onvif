@@ -1,0 +1,7 @@
+brand,ip,web_uname,web_passwd,onvif_uname,onvif_passwd,state
+Dahua,192.168.0.1,admin,123456,admin,654321,Done
+Dahua,192.168.0.2,admin,123456,admin,654321,Done
+Dahua,192.168.0.3,admin,123456,admin,654321,Done
+Dahua,192.168.0.4,admin,123456,admin,654321,Done
+Dahua,192.168.0.5,admin,123456,admin,654321,Done
+Dahua,192.168.0.6,admin,123456,admin,654321,Done

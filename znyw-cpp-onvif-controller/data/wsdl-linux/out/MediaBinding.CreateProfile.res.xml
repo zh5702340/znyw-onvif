@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SOAP-ENV:Envelope
+    xmlns:SOAP-ENV="http://www.w3.org/2003/05/soap-envelope"
+    xmlns:SOAP-ENC="http://www.w3.org/2003/05/soap-encoding"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:c14n="http://www.w3.org/2001/10/xml-exc-c14n#"
+    xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+    xmlns:saml1="urn:oasis:names:tc:SAML:1.0:assertion"
+    xmlns:saml2="urn:oasis:names:tc:SAML:2.0:assertion"
+    xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd"
+    xmlns:xenc="http://www.w3.org/2001/04/xmlenc#"
+    xmlns:wsc="http://docs.oasis-open.org/ws-sx/ws-secureconversation/200512"
+    xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd"
+    xmlns:chan="http://schemas.microsoft.com/ws/2005/02/duplex"
+    xmlns:wsa5="http://www.w3.org/2005/08/addressing"
+    xmlns:xmime="http://tempuri.org/xmime.xsd"
+    xmlns:xop="http://www.w3.org/2004/08/xop/include"
+    xmlns:tt="http://www.onvif.org/ver10/schema"
+    xmlns:wsnt="http://docs.oasis-open.org/wsn/b-2"
+    xmlns:wsrfbf="http://docs.oasis-open.org/wsrf/bf-2"
+    xmlns:wstop="http://docs.oasis-open.org/wsn/t-1"
+    xmlns:tds="http://www.onvif.org/ver10/device/wsdl"
+    xmlns:timg="http://www.onvif.org/ver20/imaging/wsdl"
+    xmlns:tptz="http://www.onvif.org/ver20/ptz/wsdl"
+    xmlns:trt="http://www.onvif.org/ver10/media/wsdl">
+ <SOAP-ENV:Header>
+ </SOAP-ENV:Header>
+ <SOAP-ENV:Body>
+  <trt:CreateProfileResponse>
+   <trt:Profile token="" fixed="false">
+    <!-- extensibility element(s) -->
+    <tt:Name></tt:Name>
+    <tt:VideoSourceConfiguration ViewMode="" token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:SourceToken></tt:SourceToken>
+     <tt:Bounds x="0" y="0" width="0" height="0"></tt:Bounds>
+
+     <tt:Extension>
+      <!-- extensibility element(s) -->
+      <tt:Rotate Mirror="false">
+       <!-- extensibility element(s) -->
+       <tt:Mode>OFF</tt:Mode>
+       <tt:Degree>0</tt:Degree>
+       <tt:Extension>
+        <!-- extensibility element(s) -->
+
+       </tt:Extension>
+      </tt:Rotate>
+      <tt:Extension>
+       <!-- extensibility element(s) -->
+       <tt:LensDescription FocalLength="0.0">
+        <!-- extensibility element(s) -->
+        <tt:Offset x="0.0" y="0.0"></tt:Offset>
+        <tt:Projection>
+         <!-- extensibility element(s) -->
+         <tt:Angle>0.0</tt:Angle>
+         <tt:Radius>0.0</tt:Radius>
+        </tt:Projection>
+        <tt:XFactor>0.0</tt:XFactor>
+
+       </tt:LensDescription>
+       <tt:SceneOrientation>
+        <!-- extensibility element(s) -->
+        <tt:Mode>MANUAL</tt:Mode>
+        <tt:Orientation></tt:Orientation>
+       </tt:SceneOrientation>
+
+      </tt:Extension>
+     </tt:Extension>
+    </tt:VideoSourceConfiguration>
+    <tt:AudioSourceConfiguration token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:SourceToken></tt:SourceToken>
+
+    </tt:AudioSourceConfiguration>
+    <tt:VideoEncoderConfiguration GuaranteedFrameRate="false" token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:Encoding>JPEG</tt:Encoding>
+     <tt:Resolution>
+      <!-- extensibility element(s) -->
+      <tt:Width>0</tt:Width>
+      <tt:Height>0</tt:Height>
+     </tt:Resolution>
+     <tt:Quality>0.0</tt:Quality>
+     <tt:RateControl>
+      <!-- extensibility element(s) -->
+      <tt:FrameRateLimit>0</tt:FrameRateLimit>
+      <tt:EncodingInterval>0</tt:EncodingInterval>
+      <tt:BitrateLimit>0</tt:BitrateLimit>
+     </tt:RateControl>
+     <tt:MPEG4>
+      <!-- extensibility element(s) -->
+      <tt:GovLength>0</tt:GovLength>
+      <tt:Mpeg4Profile>SP</tt:Mpeg4Profile>
+     </tt:MPEG4>
+     <tt:H264>
+      <!-- extensibility element(s) -->
+      <tt:GovLength>0</tt:GovLength>
+      <tt:H264Profile>Baseline</tt:H264Profile>
+     </tt:H264>
+     <tt:Multicast>
+      <!-- extensibility element(s) -->
+      <tt:Address>
+       <!-- extensibility element(s) -->
+       <tt:Type>IPv4</tt:Type>
+       <tt:IPv4Address></tt:IPv4Address>
+       <tt:IPv6Address></tt:IPv6Address>
+      </tt:Address>
+      <tt:Port>0</tt:Port>
+      <tt:TTL>0</tt:TTL>
+      <tt:AutoStart>false</tt:AutoStart>
+
+     </tt:Multicast>
+     <tt:SessionTimeout>PT0S</tt:SessionTimeout>
+
+    </tt:VideoEncoderConfiguration>
+    <tt:AudioEncoderConfiguration token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:Encoding>G711</tt:Encoding>
+     <tt:Bitrate>0</tt:Bitrate>
+     <tt:SampleRate>0</tt:SampleRate>
+     <tt:Multicast>
+      <!-- extensibility element(s) -->
+      <tt:Address>
+       <!-- extensibility element(s) -->
+       <tt:Type>IPv4</tt:Type>
+       <tt:IPv4Address></tt:IPv4Address>
+       <tt:IPv6Address></tt:IPv6Address>
+      </tt:Address>
+      <tt:Port>0</tt:Port>
+      <tt:TTL>0</tt:TTL>
+      <tt:AutoStart>false</tt:AutoStart>
+
+     </tt:Multicast>
+     <tt:SessionTimeout>PT0S</tt:SessionTimeout>
+
+    </tt:AudioEncoderConfiguration>
+    <tt:VideoAnalyticsConfiguration token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:AnalyticsEngineConfiguration>
+      <!-- extensibility element(s) -->
+      <tt:AnalyticsModule Name="" Type="xsd:string">
+       <!-- extensibility element(s) -->
+       <tt:Parameters>
+        <!-- extensibility element(s) -->
+        <tt:SimpleItem Name="" Value="">
+        </tt:SimpleItem>
+        <tt:ElementItem Name="">
+         <!-- extensibility element(s) -->
+        </tt:ElementItem>
+        <tt:Extension>
+         <!-- extensibility element(s) -->
+        </tt:Extension>
+       </tt:Parameters>
+      </tt:AnalyticsModule>
+      <tt:Extension>
+       <!-- extensibility element(s) -->
+
+      </tt:Extension>
+     </tt:AnalyticsEngineConfiguration>
+     <tt:RuleEngineConfiguration>
+      <!-- extensibility element(s) -->
+      <tt:Rule Name="" Type="xsd:string">
+       <!-- extensibility element(s) -->
+       <tt:Parameters>
+        <!-- extensibility element(s) -->
+        <tt:SimpleItem Name="" Value="">
+        </tt:SimpleItem>
+        <tt:ElementItem Name="">
+         <!-- extensibility element(s) -->
+        </tt:ElementItem>
+        <tt:Extension>
+         <!-- extensibility element(s) -->
+        </tt:Extension>
+       </tt:Parameters>
+      </tt:Rule>
+      <tt:Extension>
+       <!-- extensibility element(s) -->
+
+      </tt:Extension>
+     </tt:RuleEngineConfiguration>
+
+    </tt:VideoAnalyticsConfiguration>
+    <tt:PTZConfiguration MoveRamp="0" PresetRamp="0" PresetTourRamp="0" token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:NodeToken></tt:NodeToken>
+     <tt:DefaultAbsolutePantTiltPositionSpace>http://www.example.com/schema/anyURI</tt:DefaultAbsolutePantTiltPositionSpace>
+     <tt:DefaultAbsoluteZoomPositionSpace>http://www.example.com/schema/anyURI</tt:DefaultAbsoluteZoomPositionSpace>
+     <tt:DefaultRelativePanTiltTranslationSpace>http://www.example.com/schema/anyURI</tt:DefaultRelativePanTiltTranslationSpace>
+     <tt:DefaultRelativeZoomTranslationSpace>http://www.example.com/schema/anyURI</tt:DefaultRelativeZoomTranslationSpace>
+     <tt:DefaultContinuousPanTiltVelocitySpace>http://www.example.com/schema/anyURI</tt:DefaultContinuousPanTiltVelocitySpace>
+     <tt:DefaultContinuousZoomVelocitySpace>http://www.example.com/schema/anyURI</tt:DefaultContinuousZoomVelocitySpace>
+     <tt:DefaultPTZSpeed>
+      <!-- extensibility element(s) -->
+      <tt:PanTilt x="0.0" y="0.0" space="http://www.example.com/schema/anyURI"></tt:PanTilt>
+      <tt:Zoom x="0.0" space="http://www.example.com/schema/anyURI"></tt:Zoom>
+     </tt:DefaultPTZSpeed>
+     <tt:DefaultPTZTimeout>PT0S</tt:DefaultPTZTimeout>
+     <tt:PanTiltLimits>
+      <!-- extensibility element(s) -->
+      <tt:Range>
+       <!-- extensibility element(s) -->
+       <tt:URI>http://www.example.com/schema/anyURI</tt:URI>
+       <tt:XRange>
+        <!-- extensibility element(s) -->
+        <tt:Min>0.0</tt:Min>
+        <tt:Max>0.0</tt:Max>
+       </tt:XRange>
+       <tt:YRange>
+        <!-- extensibility element(s) -->
+        <tt:Min>0.0</tt:Min>
+        <tt:Max>0.0</tt:Max>
+       </tt:YRange>
+      </tt:Range>
+     </tt:PanTiltLimits>
+     <tt:ZoomLimits>
+      <!-- extensibility element(s) -->
+      <tt:Range>
+       <!-- extensibility element(s) -->
+       <tt:URI>http://www.example.com/schema/anyURI</tt:URI>
+       <tt:XRange>
+        <!-- extensibility element(s) -->
+        <tt:Min>0.0</tt:Min>
+        <tt:Max>0.0</tt:Max>
+       </tt:XRange>
+      </tt:Range>
+     </tt:ZoomLimits>
+     <tt:Extension>
+      <!-- extensibility element(s) -->
+
+      <tt:PTControlDirection>
+       <!-- extensibility element(s) -->
+       <tt:EFlip>
+        <!-- extensibility element(s) -->
+        <tt:Mode>OFF</tt:Mode>
+
+       </tt:EFlip>
+       <tt:Reverse>
+        <!-- extensibility element(s) -->
+        <tt:Mode>OFF</tt:Mode>
+
+       </tt:Reverse>
+       <tt:Extension>
+        <!-- extensibility element(s) -->
+
+       </tt:Extension>
+      </tt:PTControlDirection>
+      <tt:Extension>
+       <!-- extensibility element(s) -->
+
+      </tt:Extension>
+     </tt:Extension>
+    </tt:PTZConfiguration>
+    <tt:MetadataConfiguration CompressionType="" GeoLocation="false" ShapePolygon="false" token="">
+     <!-- extensibility element(s) -->
+     <tt:Name></tt:Name>
+     <tt:UseCount>0</tt:UseCount>
+     <tt:PTZStatus>
+      <!-- extensibility element(s) -->
+      <tt:Status>false</tt:Status>
+      <tt:Position>false</tt:Position>
+      <tt:FieldOfView>false</tt:FieldOfView>
+     </tt:PTZStatus>
+     <tt:Events>
+      <!-- extensibility element(s) -->
+      <tt:Filter>
+       <!-- extensibility element(s) -->
+
+      </tt:Filter>
+      <tt:SubscriptionPolicy>
+
+      </tt:SubscriptionPolicy>
+
+     </tt:Events>
+     <tt:Analytics>false</tt:Analytics>
+     <tt:Multicast>
+      <!-- extensibility element(s) -->
+      <tt:Address>
+       <!-- extensibility element(s) -->
+       <tt:Type>IPv4</tt:Type>
+       <tt:IPv4Address></tt:IPv4Address>
+       <tt:IPv6Address></tt:IPv6Address>
+      </tt:Address>
+      <tt:Port>0</tt:Port>
+      <tt:TTL>0</tt:TTL>
+      <tt:AutoStart>false</tt:AutoStart>
+
+     </tt:Multicast>
+     <tt:SessionTimeout>PT0S</tt:SessionTimeout>
+
+     <tt:AnalyticsEngineConfiguration>
+      <!-- extensibility element(s) -->
+      <tt:AnalyticsModule Name="" Type="xsd:string">
+       <!-- extensibility element(s) -->
+       <tt:Parameters>
+        <!-- extensibility element(s) -->
+        <tt:SimpleItem Name="" Value="">
+        </tt:SimpleItem>
+        <tt:ElementItem Name="">
+         <!-- extensibility element(s) -->
+        </tt:ElementItem>
+        <tt:Extension>
+         <!-- extensibility element(s) -->
+        </tt:Extension>
+       </tt:Parameters>
+      </tt:AnalyticsModule>
+      <tt:Extension>
+       <!-- extensibility element(s) -->
+
+      </tt:Extension>
+     </tt:AnalyticsEngineConfiguration>
+     <tt:Extension>
+      <!-- extensibility element(s) -->
+
+     </tt:Extension>
+    </tt:MetadataConfiguration>
+    <tt:Extension>
+     <!-- extensibility element(s) -->
+
+     <tt:AudioOutputConfiguration token="">
+      <!-- extensibility element(s) -->
+      <tt:Name></tt:Name>
+      <tt:UseCount>0</tt:UseCount>
+      <tt:OutputToken></tt:OutputToken>
+      <tt:SendPrimacy>http://www.example.com/schema/anyURI</tt:SendPrimacy>
+      <tt:OutputLevel>0</tt:OutputLevel>
+
+     </tt:AudioOutputConfiguration>
+     <tt:AudioDecoderConfiguration token="">
+      <!-- extensibility element(s) -->
+      <tt:Name></tt:Name>
+      <tt:UseCount>0</tt:UseCount>
+
+     </tt:AudioDecoderConfiguration>
+     <tt:Extension>
+      <!-- extensibility element(s) -->
+
+     </tt:Extension>
+    </tt:Extension>
+   </trt:Profile>
+  </trt:CreateProfileResponse>
+ </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
